@@ -2,4 +2,4 @@
 
 ## Biology/Population
 
-[[Seamarea|The Seamare]]
+[[Seamares|The Seamare]]
