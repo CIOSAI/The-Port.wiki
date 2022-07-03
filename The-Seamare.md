@@ -30,3 +30,5 @@ This is one of the gold mask owners, about maybe a little more than a dozen in t
 This dude puts a crown on top of the golden mask, and lemme tell you about crowns, they don't even exist in East Asia, not that any of the species at The Port has this culture either. He heard about crowns in books about the west and just decided to make one for himself.
 
 And those guards, *to be fair The Port is indeed not the safest place out there*, but a whole guard team just to go to the market shopping, he could've spent those money to just buy the stuff directly, but no, he wants to go to the market, sure.
+
+*Everyone can succeed, work even just a tiny bit harder than the yesterday you, and you can be like me too, luck comes to those who don't chase luck, as my grandfather always say, he lived his whole life as a poor landlord. -Sikormaitsian -King bullsh\*t- Lgayang, as his 32 man guard team picks up the crown fallen 4 meters onto the floor, back up to him.*
