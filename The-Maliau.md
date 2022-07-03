@@ -12,7 +12,7 @@ The way the spear gun functions -one Maliaunese crafter apprentice told me- is l
 
 "He thangnalia tu sunue?" asks the distributor, "He inia kongkong tu uen loh." he answers, I think they are talking about the types of tea leaves or something to do with leaves, I'm not familiar with the Maliau language like they are.
 
-But I will pick it up some time, the Maliaus are very aware of their population size here, they do a lot of work to keep their culture running, including, teaching all their business partners their language, by inventing them to their place to eat, lovely folks.
+But I will pick it up some time, they teach it to outsiders, the Maliaus are very aware of their population size here, they do a lot of work to keep their culture running, including, teaching all their business partners their language, by inviting them to their place to eat, lovely folks.
 
 ### The smell of blood, not fishy like the other times...
 
