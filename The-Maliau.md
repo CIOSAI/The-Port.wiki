@@ -21,3 +21,16 @@ It's the corpse of a robber and r\*per, on his head stuck a spear, fishing spear
 Fish are not the only thing the Maliau hunts, their tight community is known to be very... let's say "supportive"... sometimes. It is said the fastest way to become famous in The Port is to hurt or help a Maliau, either way the next day morning all Maliaus will know your name. That "fish" was hunted for having hurt several Maliau folks, surely a fair outcome but it can be a bit hard to not be frightened seeing the execution just happening right at a random back alley.
 
 They do clean the scene up afterwards, they are very good at cleaning up blood, either fish blood or... you get it, don't mess with the Maliaus, don't mess with *any* Maliau.
+
+### Soothing melodies kiss my ears
+
+It is night time, these Maliau dads are having a "Dad's night", playing the stringed instrument "ingkilui", singing songs of fishermen, a fish-oil-lamp dimly lights up their faces, like the the hammerhead shark of your world, wide horizontally. They noticed me and hand me a piece of dried fish, I politely decline.
+
+Sitting by their side, breeze blows on my face, they teach me line by line one of the easier songs...
+
+*Inia ta metua sai loh*
+*Inia ta metua kau toh*
+*He iau ma, he iau ma*
+*No lang inia sunue loh*
+
+It's really hard to imagine this man is the same man who shot the robbers head through just this afternoon.
