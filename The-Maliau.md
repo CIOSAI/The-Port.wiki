@@ -24,7 +24,7 @@ They do clean the scene up afterwards, they are very good at cleaning up blood, 
 
 ### Soothing melodies kiss my ears
 
-It is night time, these Maliau dads are having a "Dad's night", playing the stringed instrument "ingkilui", singing songs of fishermen, a fish-oil-lamp dimly lights up their faces, like the the hammerhead shark of your world, wide horizontally. They noticed me and hand me a piece of dried fish, I politely decline.
+It is night time, these Maliau dads are having a "Dad's night", playing the stringed instrument "ingkilui", singing songs of fishermen, a fish-oil-lamp dimly lights up their faces, like the hammerhead shark of your world, wide horizontally. They noticed me and hand me a piece of dried fish, I politely decline.
 
 Sitting by their side, breeze blows on my face, they teach me line by line one of the easier songs...
 
