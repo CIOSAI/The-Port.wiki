@@ -7,4 +7,4 @@ Creatures of almost purely yin energy, naturally dwell in the rock cracks and ra
 
 The seamare are very thoughtful creatures, they wear mask so that the others can tell where their face are, when there's none- No they are not thoughtful, or maybe some are, the mask was indeed to have a face for folks to look at, but there are other reasons, one of them is social status, like humans as you are likely familiar with, the seamare wear funky things to look more powerful or rich, these mask is their fashion playground.
 
-*My coworkers all wear golden mask now, our business is going very well, I don't see what of our investment is "a gamble", kelp coin price is not flopping anytime soon. -The aforementioned waiter, who now wears iron mask again, like last year, and last-last year*
+*My coworkers all wear golden masks now, our business is going very well, I don't see what of our investment is "a gamble", kelp coin price is not flopping anytime soon. -The aforementioned waiter, who now wears iron mask again, like last year, and last-last year*
