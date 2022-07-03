@@ -22,3 +22,11 @@ Ranking lowest to highest, with red-coral taking at least 40 times the energy a 
 In fact, of the four, only iron is affordable for one seamare to sustain...
 The rest, you need to either take energy from other seamares... or feed it with other seamares...
 
+### Guns, spears, armors copper or brass, guards the leviathan
+The leviathan of a carriage, and the very much average sized seamare inside, I guess ghostly beings don't need to worry about falling.
+
+This is one of the gold mask owners, about maybe a little more than a dozen in this entire city, Si-kor-mai-tsian Lgayang, or the title he asked me to tell you, King Lgayang, is full of bullsh\*t.
+
+This dude puts a crown on top of the golden mask, and lemme tell you about crowns, they don't even exist in East Asia, not that any of the species at The Port has this culture either. He heard about crowns in books about the west and just decided to make one for himself.
+
+And those guards, *to be fair The Port is indeed not the safest place out there*, but a whole guard team just to go to the market shopping, he could've spent those money to just buy the stuff directly, but no, he wants to go to the market, sure.
