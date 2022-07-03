@@ -8,3 +8,17 @@ Creatures of almost purely yin energy, naturally dwell in the rock cracks and ra
 The seamare are very thoughtful creatures, they wear mask so that the others can tell where their face are, when there's none- No they are not thoughtful, or maybe some are, the mask was indeed to have a face for folks to look at, but there are other reasons, one of them is social status, like humans as you are likely familiar with, the seamare wear funky things to look more powerful or rich, these mask is their fashion playground.
 
 *My coworkers all wear golden masks now, our business is going very well, I don't see what of our investment is "a gamble", kelp coin price is not flopping anytime soon. -The aforementioned waiter, who now wears iron mask again, like last year, and last-last year*
+
+### Seamare Beetle
+The masks are also living things, this time purely yang, feed on yin energy, "beetle" is perhaps not the most accurate word but there are no earthly counter parts I can think of.
+
+There are 4 types :
+- Iron
+- Silver
+- Gold
+- Red Coral
+
+Ranking lowest to highest, with red-coral taking at least 40 times the energy a seamare can safely give to live, but they don't go extinct from natural selection, because all seamares, want to wear it.
+In fact, of the four, only iron is affordable for one seamare to sustain...
+The rest, you need to either take energy from other seamares... or feed it with other seamares...
+
