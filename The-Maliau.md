@@ -33,4 +33,4 @@ Sitting by their side, breeze blows on my face, they teach me line by line one o
 - *He iau ma, he iau ma*
 - *No lang inia sunue loh*
 
-It's really hard to imagine this man is the same man who shot the robbers head through just this afternoon.
+It's really hard to imagine this man is the same man who shot through the robber's head just this afternoon.
