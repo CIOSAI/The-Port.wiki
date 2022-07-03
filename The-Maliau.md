@@ -1,4 +1,4 @@
-# Psssk! Steel string screech, sparks, against the spear gun.
+# Psssk! Steel string screeches, sparks, against the spear gun.
 
 Another fish pierced by the spear gun of the Maliau. 
 
