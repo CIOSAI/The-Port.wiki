@@ -2,6 +2,8 @@
 
 In the noisy restaurant, under fish-oil-lit lamps, this damp afternoon is just as windy as any other. Chattering jumps from one mouth to the next ear, in between them, the smoke phases in and out, the rusted iron mask levitate, on its mechanical hands are dirty plates of customers.
 
+![haikui seamare](https://user-images.githubusercontent.com/89374056/177051630-4e87e9a0-6452-418e-87f1-50b9d3c1422c.png)
+
 ## The Seamare
 Creatures of almost purely yin energy, naturally dwell in the rock cracks and ravines of deep sea. Some now out of the water and work at the port in various jobs, on land, as most creatures are, yang dominant, thus the mask and mechanical hands, yang things are more physical leaning than yin things, holding dirty plates with just your mind... proves ineffective, one can say, I mean, you can try.
 
