@@ -28,9 +28,9 @@ It is night time, these Maliau dads are having a "Dad's night", playing the stri
 
 Sitting by their side, breeze blows on my face, they teach me line by line one of the easier songs...
 
-*Inia ta metua sai loh*
-*Inia ta metua kau toh*
-*He iau ma, he iau ma*
-*No lang inia sunue loh*
+- *Inia ta metua sai loh*
+- *Inia ta metua kau toh*
+- *He iau ma, he iau ma*
+- *No lang inia sunue loh*
 
 It's really hard to imagine this man is the same man who shot the robbers head through just this afternoon.
