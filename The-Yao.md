@@ -4,7 +4,9 @@
 
 Yao [[rank-transcend|The Six Ranks]] from animal to human, it happens in the rare case when an animal that normally don't eat human flesh does it(animals that already do takes more).
 
-This process is similar in other rank transcendence, particularly common in ghosts and demons, hence the often-heard shapeshifting ability, this is a survivorship bias, those who bother humans probably have eaten some. Other transcendences process has been discovered before, becoming a buddha for example, you study, they too possess shapeshifting ability, but humans aren't equipped biologically to sense those differences as anything other than a calming aura.
+This process is similar in other rank transcendence, particularly common in ghosts and demons, hence the often-heard shapeshifting ability, this is a survivorship bias, those who bother humans probably have eaten some. 
+
+Other transcendences process has been discovered before, becoming a buddha for example, you study, they too possess shapeshifting ability, but humans aren't equipped biologically to sense those differences as anything other than a calming aura.
 
 ## Yao in The Port
 
