@@ -31,4 +31,10 @@ But master [[Iap Pak|Iap Pak]] does confirm that he had this student.
 From what I can tell, master Iap Pak is very trustworthy, but perhaps he had mistaken the thief for this student of his, he might be right tho, as that student did indeed go missing after that.
 
 ### Aftermath
-The owner strengthened the gate, making it even heavier, but no other defenses, he believed it was something stronger than a dragon that he also believed would be a mortal being.
+The owner strengthened the gate, making it even heavier, but no other defenses was added, this proves ineffective.
+He believed it was something stronger than a dragon that he also believed would be a mortal being.
+
+## The Second Heist
+
+yeah it happened again idek.
+
