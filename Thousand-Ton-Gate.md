@@ -18,3 +18,5 @@ He was confident about the security of it.
 ## The First Heist
 
 \*No one knows exactly what happened, the treasure was stolen, the gate was opened, but nothing beyond that is confirmed, the follow is a popular theory.
+
+This theory is told in the form of [[a legend|The Thief of the Thousand Ton Gate]] especially popular among [[the Yao|Yao]].
