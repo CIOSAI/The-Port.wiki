@@ -1,6 +1,7 @@
+# todo
+
 Yao is a type of rank-transcedent being.
-Ranks:
-traditional 6 ranks are god, asura, human, animal, ghost, demon, this is of course in human's perpective, there are no short of 18 ranks, rank-transcendence means being across 2 or more ranks in one life, rank transcendent beings can shapeshift between the ranks they occupy.
+
 Yao:
 Yao specifically transcend from animal to human, it happens in the rare case when an animal that normally don't eat human flesh does it(animals that already do takes more). 
 This process is similar in other rank transcendence, particularly common in ghosts and demons, hence the oftenheard shapeshifting ability, this is a survivorship bias, those who bother humans probably have eaten some. Other trandences process has been discovered before, becoming a buddha for example, you study, they too possess shapeshifting ability, but humans aren't equipped biologically to sense those differences as anything other than a calming aura.
