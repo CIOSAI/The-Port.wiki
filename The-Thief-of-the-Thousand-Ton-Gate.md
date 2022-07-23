@@ -1,4 +1,4 @@
-_Thousand Ton Gate was the largest heaviest gate ever._
+_[[Thousand Ton Gate|Thousand Ton Gate]] was the largest heaviest gate ever._
 
 _It was said that not even a dragon would lift the gate an inch._
 
