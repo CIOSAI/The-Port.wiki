@@ -17,6 +17,18 @@ He was confident about the security of it.
 
 ## The First Heist
 
-\*No one knows exactly what happened, the treasure was stolen, the gate was opened, but nothing beyond that is confirmed, the follow is a popular theory.
+\*No one knows exactly what happened, the gate was opened, but nothing beyond that is confirmed, the follow is a popular theory.
 
 This theory is told in the form of [[a legend|The Thief of the Thousand Ton Gate]] especially popular among [[the Yao|the Yao]].
+
+### Evidences Against
+In the legend claims that the owner (who is a maliau) fed his daughter maliau flesh, which is suspicious considering that the maliau are usually very caring, for other maliau especially, and that he would choose a female to inherit his business empire, the maliau indeed aren't as patriarchal but the other companies that she would have to deal with are.
+
+### Evidences Supporting
+But master [[Iap Pak|Iap Pak]] does confirm that he had this student.
+
+### My Conclusion
+From what I can tell, master Iap Pak is very trustworthy, but perhaps he had mistaken the thief for this student of his, he might be right tho, as that student did indeed go missing after that.
+
+### Aftermath
+The owner strengthened the gate, making it even heavier, but no other defenses, he believed it was something stronger than a dragon that he also believed would be a mortal being.
