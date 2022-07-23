@@ -17,3 +17,4 @@ He was confident about the security of it.
 
 ## The First Heist
 
+\*No one knows exactly what happened, the treasure was stolen, the gate was opened, but nothing beyond that is confirmed, the follow is a popular theory.
