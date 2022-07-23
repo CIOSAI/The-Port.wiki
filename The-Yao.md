@@ -34,7 +34,7 @@ _It was said that not even a dragon would lift the gate an inch._
 
 _But one day the owner found the gate opened, awed, he hired mercenaries to bring him the thief, alive._
 
-_The town folks began speculating, maybe he did it himself for clout, maybe the gate had fatal flaws, maybe the gods had enough of him._
+_The town folks began speculating, maybe he did it himself for clout, maybe the gate had fatal flaws, maybe the gods had had enough of him._
 
 _But one respected old monk [[Iap Pak(葉北)|Iap Pak]] knew immediately who did it._
 
