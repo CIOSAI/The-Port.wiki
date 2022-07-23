@@ -25,3 +25,6 @@ However, and I'm not sure if this is true, lizard/snake Yao have been said to en
 Since they don't fit well with others, they often hang out with other Yao.
 
 I have joined a game of Mahjong with them before, I didn't get to play with their club head, who is a dog Yao, they say he can't pull the poker face, and none-Yao are the only to watch facial expressions, the cat Yao he does play with always wins tho, I wonder why...
+
+It was a great afternoon, they told me about the legend of Thief of [[the Thousand Ton Gate(千斤關賊)|Thousand Ton Gate]], here goes:
+
